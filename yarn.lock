@@ -1481,10 +1481,10 @@
     "@babel/helper-validator-option" "^7.18.6"
     "@babel/plugin-transform-typescript" "^7.18.6"
 
-"@babel/runtime@7.29.14":
-  version "7.29.14"
-  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.14.tgz#9ad0cc2addbbc8c46adaec9e90b21bb76d42b483"
-  integrity sha512-Y5tqevQaUAZhhj82BpYMNC1ssvLQTVAfwKdm8iy8qwmhvC2/CpcAu8OC+QEtjM7pMk7knx83u1Qj8gzkicyelw==
+"@babel/runtime@8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-8.1.5.tgz#f982d9d1c0105e7ecace0dedba07b8d7d039d943"
+  integrity sha512-XR0q8unX25uRjgbf0N34x/Tn8KCOkRnipHql9RNQZZ9pAgkmrps/C/sdnKPeNj9jIXQjE/cwQOBXRXB8b/LtRA==
 
 "@babel/runtime@^7.0.0", "@babel/runtime@^7.12.5":
   version "7.17.9"
